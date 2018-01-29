@@ -41,7 +41,7 @@ Run the pipeline with the command:
 This will populate the config files with fields.
 
 ***
-### 3.3 Populate the config files
+### 3.3 Fill in the fields in the config
 Fill out the fields with the locations of your corresponding directories or API keys.
 Check the [TrusightCancer configuration file](https://github.com/VillemP/illumina-pipeline/wiki/TrusightCancer#configuration-file) and [TrusightOne configuration file](https://github.com/VillemP/illumina-pipeline/wiki/TrusightOne#configuration-file) pages for more info.
 ***
