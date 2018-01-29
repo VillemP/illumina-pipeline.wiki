@@ -48,4 +48,4 @@ Custom gene panels (panels that correspond to a specific orderkey, compile multi
 
 `self[('key', 'otherkey')] = [panel for panel in handler.panels if panel.id == "some_PanelApp_key" or "ABC1" in panel.genes]`
 
-## Legacy tools
+## 4. Legacy tools
