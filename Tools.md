@@ -4,7 +4,9 @@ Running the --update tool requires access to API keys for OMIM. HGNC and HPO ext
 ## 3. JSON tool
 This tool can be used to download, update and maintain gene panels that are used for making specific orders on samples, i.e. the final annotation tables will be autofiltered to show variants of a specific gene panel (e.g. Intellectual Disability or Charcot-Marie-Tooth disease). Gene panels are based on the [UK Genomics PanelApp panels](https://panelapp.genomicsengland.co.uk/). This helps in quickly identifying pathogenic variants based on clinical hypothesis. 
 
-Currently the tool will not remove old panels from local files, meaning if any panels are removed externally, they will still exist in their previous format locally. **However if a panel is modified, all modifications will be represented locally on update!**
+The local representation of the PanelApp data is used to create a stable environment in which to run the pipeline. However updates can be easily downloaded with the same tool.
+
+Currently the tool will not remove old panels from local files, meaning if any panels are removed externally, they will still exist in their previous format locally. **However if a panel is modified, all external modifications will be implemented locally!** This means if a gene is removed from a panel, it will also be removed from your local panel.
 ### 3.1. Initial downloading of gene panels
 1. `python illumina_pipe.py --json
 2. `yes`
