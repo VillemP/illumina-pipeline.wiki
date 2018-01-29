@@ -19,10 +19,14 @@ Licenses for some programs are required and access is granted by each entity.
 Download and install these programs according to the respective resources in the links given and take note of where the applications are located (e.g. ~/NGS/programs/GATK/gatktoolkit.jar) for the pipeline configuration file.
 ### 2.2 External data
 Downloading and saving external data is required for quick annotations. Approximately 50GB of disk space will be required.
-1. Additional data is required for ANNOVAR annotations according to this [guide](http://annovar.openbioinformatics.org/en/latest/user-guide/startup/).
-2. A reference genome for GATK (hg19/GRCh37) from [1000genomes](ftp://ftp-trace.ncbi.nih.gov/1000genomes/ftp/technical/reference/) or [UCSC](http://hgdownload.cse.ucsc.edu/goldenPath/hg19/bigZips/).
-3. A list of genes that is covered on the sequenced panel (e.g. [Truesight One Expanded gene list](https://support.illumina.com/downloads/trusight_one_sequencing_panel_product_file.html) or [Miniseq gene list](https://www.illumina.com/content/dam/illumina-marketing/documents/products/gene_lists/gene_list_trusight_cancer.xlsx) in text format, with each gene followed by the tab seperated average coverage percentage value [values 0.0 ... 100.0], can be set to 0.0 for now).
-4. After configuration PanelApp gene panel, OMIM, HPO, HGNC data [must be downloaded](https://github.com/VillemP/illumina-pipeline/wiki/Setup#35-download-final-additional-data) using the built in [tools](https://github.com/VillemP/illumina-pipeline/wiki/Tools). 
+#### 1. ANNOVAR DB
+Additional data is required for ANNOVAR annotations according to this [guide](http://annovar.openbioinformatics.org/en/latest/user-guide/startup/).
+#### 2. Reference genome
+A reference genome for GATK (hg19/GRCh37) from [1000genomes](ftp://ftp-trace.ncbi.nih.gov/1000genomes/ftp/technical/reference/) or [UCSC](http://hgdownload.cse.ucsc.edu/goldenPath/hg19/bigZips/).
+#### 3. NGS panel gene lists
+A list of genes that is covered on the sequenced panel (e.g. [Truesight One Expanded gene list](https://support.illumina.com/downloads/trusight_one_sequencing_panel_product_file.html) or [Miniseq gene list](https://www.illumina.com/content/dam/illumina-marketing/documents/products/gene_lists/gene_list_trusight_cancer.xlsx) in text format, with each gene followed by the tab seperated average coverage percentage value [values 0.0 ... 100.0], can be set to 0.0 for now).
+#### 4. Local OMIM, HPO, HGNC data
+After configuration PanelApp gene panel, OMIM, HPO, HGNC data [must be downloaded](https://github.com/VillemP/illumina-pipeline/wiki/Setup#35-download-final-additional-data) using the built in [tools](https://github.com/VillemP/illumina-pipeline/wiki/Tools). 
 
 
 ## 3. Configuration
