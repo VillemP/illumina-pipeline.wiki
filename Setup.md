@@ -26,7 +26,7 @@ A reference genome for GATK (hg19/GRCh37) from [1000genomes](ftp://ftp-trace.ncb
 #### 3. NGS panel gene lists
 A list of genes that is covered on the sequenced panel (e.g. [Truesight One Expanded gene list](https://support.illumina.com/downloads/trusight_one_sequencing_panel_product_file.html) or [Miniseq gene list](https://www.illumina.com/content/dam/illumina-marketing/documents/products/gene_lists/gene_list_trusight_cancer.xlsx) in text format, with each gene followed by the tab seperated average coverage percentage value [values 0.0 ... 100.0], can be set to 0.0 for now).
 #### 4. Local OMIM, HPO, HGNC data
-After configuration PanelApp gene panel, OMIM, HPO, HGNC data [must be downloaded](https://github.com/VillemP/illumina-pipeline/wiki/Setup#35-download-final-additional-data) using the built in [tools](https://github.com/VillemP/illumina-pipeline/wiki/Tools). 
+After configuration PanelApp gene panel, OMIM, HPO, HGNC data [must be downloaded](https://github.com/VillemP/illumina-pipeline/wiki/Setup#35-download-final-additional-data) using the built in [tools](https://github.com/VillemP/illumina-pipeline/wiki/Tools). This data is used to annotate the variants based on the gene where the variant is located.
 
 
 ## 3. Configuration
