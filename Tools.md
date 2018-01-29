@@ -2,13 +2,23 @@
 ## Gene search
 ## JSON tool
 ### Initial downloading of gene panels
+
+### Updating gene panels, creating creating summaries and gene tables
 > Initializing panels...
 > Loaded --- gene panels in --- s.
 > WARNING: You are about to download the newest gene panels. Do you wish to continue ['yes', 'y'] or load from local data and write human-readable gene tables ['no', 'n'] [Ctrl-c to quit]: 
 
 **'Yes'** will update all gene panels with the latest available data. A summary of all available panels will be written to the query.txt file in tab-delimited table format.
 
-Input **'no'** will write the output into the files and directories specified in the [config.json_dir field](https://github.com/VillemP/illumina-pipeline/wiki/TrusightOne#json_dir-datangs_datapanels). A summary of all available panels will be written to the query.txt file in tab-delimited table format.
-### Updating gene panels, creating creating summaries and gene tables
+**'No'** will write the output into the files and directories specified in the [config.json_dir field](https://github.com/VillemP/illumina-pipeline/wiki/TrusightOne#json_dir-datangs_datapanels). A text and excel file of panels and genes will be created with the name specified in [config.gene_table](https://github.com/VillemP/illumina-pipeline/wiki/TrusightOne#gene_table-datangs_datapanels_jsoncombined_tables_genestxt). 
+
+**These files will be overwritten when the tool is run!**
+_(Copy the file to a new location, use find & replace to remove '.' and then add formatting!)_
+
+A summary of custom combined panels will be written to combined_panels_summary.txt.
 ### Creating custom gene panels (editing code)
+Custom gene panels (panels that correspond to a specific orderkey, compile multiple PanelApp panels into one, add or remove single genes, etc) are defined in the [CombinedPanels class](https://github.com/VillemP/illumina-pipeline/blob/8cd2fb53771d774056e601a7dcc68e07277f1f6a/TrusightOne/gene_panel.py#L111). Adding or changing these panels is simple:
+
+`self[('key', 'otherkey')] = [panel for panel in handler.panels if panel.id == "some_PanelApp_key" or "ABC1" in panel.genes]`
+
 ## Legacy tools
