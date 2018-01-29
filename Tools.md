@@ -6,7 +6,7 @@ Running the --update tool requires access to API keys for OMIM. HGNC and HPO ext
 `python illumina_pipe.py --update`
  
 ## 2. Gene search
-This tool can be used to find genes, custom panels (panel aggregates) or PanelApp panels. The tool will try to find out if your _input query_ is a gene or panel available in your pipeline (specified by your downloaded Panels, Custom panels and genes listed in config.tsoGenes).
+This tool can be used to find genes, custom panels (panel aggregates) or [UK Genomics PanelApp panels](https://panelapp.genomicsengland.co.uk/) panels. The tool will try to find out if your _input query_ is a gene or panel available in your pipeline (specified by your downloaded Panels, Custom panels and genes listed in config.tsoGenes).
 
 The tool will also try to convert gene symbols into their HGNC counterparts as such it is useful to find gene synonyms.
 
