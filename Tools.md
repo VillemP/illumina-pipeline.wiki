@@ -1,12 +1,19 @@
-## OMIM, HPO, HGNC update
+## 1. OMIM, HPO, HGNC update
 Running the --update tool requires access to API keys for OMIM. HGNC and HPO external download links are public but can be updated manually in the [annotations.yaml config](https://github.com/VillemP/illumina-pipeline/wiki/Annotations-database-config) (created when running the tool for the first time or created manually beforehand). 
-## Gene search
-## JSON tool
-### Initial downloading of gene panels
+## 2. Gene search
+## 3. JSON tool
+### 3.1. Initial downloading of gene panels
 
-### Updating gene panels, creating creating summaries and gene tables
+### 3.2 Updating gene panels, creating creating summaries and gene tables
+1. `python illumina_pipe.py --json`
+2. `yes`
+3. `no`
+4. `ctrl+c`
+5. Copy the output files and edit
+
 > Initializing panels...
 > Loaded --- gene panels in --- s.
+
 > WARNING: You are about to download the newest gene panels. Do you wish to continue ['yes', 'y'] or load from local data and write human-readable gene tables ['no', 'n'] [Ctrl-c to quit]: 
 
 **'Yes'** will update all gene panels with the latest available data. A summary of all available panels will be written to the query.txt file in tab-delimited table format.
@@ -17,7 +24,7 @@ Running the --update tool requires access to API keys for OMIM. HGNC and HPO ext
 _(Copy the file to a new location, use find & replace to remove '.' and then add formatting!)_
 
 A summary of custom combined panels will be written to combined_panels_summary.txt.
-### Creating custom gene panels (editing code)
+### 3.3 Creating custom gene panels (editing code)
 Custom gene panels (panels that correspond to a specific orderkey, compile multiple PanelApp panels into one, add or remove single genes, etc) are defined in the [CombinedPanels class](https://github.com/VillemP/illumina-pipeline/blob/8cd2fb53771d774056e601a7dcc68e07277f1f6a/TrusightOne/gene_panel.py#L111). Adding or changing these panels is simple:
 
 `self[('key', 'otherkey')] = [panel for panel in handler.panels if panel.id == "some_PanelApp_key" or "ABC1" in panel.genes]`
