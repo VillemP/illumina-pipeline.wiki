@@ -50,7 +50,7 @@ Download the PanelApp panels using the built in tool (configs must be filled out
 
 `python ~/illumina_pipe/illumina_pipeline.py --json`
 
-Follow the [tool guide](https://github.com/VillemP/illumina-pipeline/wiki/Tools#json-tool) for more information on this tool and how to create concise human-readable gene tables for gene panels.
+Follow the [tool guide](https://github.com/VillemP/illumina-pipeline/wiki/Tools#3-json-tool) for more information on this tool and how to create concise human-readable gene tables for gene panels.
 ***
 ### 3.5 Download final additional data
 
