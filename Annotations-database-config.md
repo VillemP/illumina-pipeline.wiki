@@ -20,6 +20,6 @@ _(Twenty-two character key that can be requested from OMIM staff)_
 
 **hgnc_url**: https://www.genenames.org/cgi-bin/
 
-**hgncPath**: /media/kasutaja/data/NGS_data/Annotations/hgnc_symbols.txt
+**hgncPath**: /data/NGS_data/Annotations/hgnc_symbols.txt
 
 _(This should be the same path as in your [TrusightOne Config](https://github.com/VillemP/illumina-pipeline/wiki/TrusightOne#hgncpath-datangs_dataannotationshgnc_symbolstxt))_
