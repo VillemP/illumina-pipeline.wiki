@@ -57,7 +57,7 @@ _(path to your [NGS panel gene list](https://github.com/VillemP/illumina-pipelin
 _(path to the [downloaded HGNC symbols](https://github.com/VillemP/illumina-pipeline/wiki/Setup#35-download-final-additional-data) table)_
 
 ##### **gene_table**: /data/NGS_data/panels_json/combined_tables_genes.txt
- _(output path for JSON tool)_
+ _(Output path for JSON tool. This file will also be turned into an excel document. Overwritten if the JSON tool is run.)_
 
 ***
 
