@@ -4,6 +4,7 @@
 The configuration file should be located in the same folder as your python script illumina_pipe.py All fields can be edited to your corresponding work environment. 
 ***
 **!TruesightOneConfig**
+
 **json_dir**: /data/NGS_data/panels/ _(This is where PanelApp .json files will be stored)_
 
 **db_directory**: /data/NGS_data/tso _(Directory for the location of combined VCF files)_
