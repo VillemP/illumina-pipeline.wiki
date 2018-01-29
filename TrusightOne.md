@@ -1,9 +1,9 @@
 ## Pipeline description
 ## Configuration file
 
-All fields can be edited to your corresponding work environment. 
+The configuration file should be located in the same folder as your python script illumina_pipe.py All fields can be edited to your corresponding work environment. 
 ***
-
+**!TruesightOneConfig**
 **json_dir**: /data/NGS_data/panels/ _(This is where PanelApp .json files will be stored)_
 
 **db_directory**: /data/NGS_data/tso _(Directory for the location of combined VCF files)_
@@ -34,9 +34,9 @@ All fields can be edited to your corresponding work environment.
 
 **snpsift**: /NGS_programs/snpEff_4.3/snpEff/SnpSift.jar _(path to your SnpSift)_
 
-**tsoGenes**: /data/NGS_data/panels_json/TSO_exp_coverage.txt _(path to your NGS panel gene list)_
+**tsoGenes**: /data/NGS_data/panels_json/TSO_exp_coverage.txt _(path to your [NGS panel gene list](https://github.com/VillemP/illumina-pipeline/wiki/Setup#3-ngs-panel-gene-lists))_
 
-**hgncPath**: /data/NGS_data/Annotations/hgnc_symbols.txt _(path to the downloaded HGNC symbols table)_
+**hgncPath**: /data/NGS_data/Annotations/hgnc_symbols.txt _(path to the [downloaded HGNC symbols](https://github.com/VillemP/illumina-pipeline/wiki/Setup#35-download-final-additional-data) table)_
 
 **gene_table**: /data/NGS_data/panels_json/combined_tables_genes.txt _(output path for JSON tool)_
 
