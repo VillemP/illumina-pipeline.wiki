@@ -1,4 +1,5 @@
 ## OMIM, HPO, HGNC update
+Running the --update tool requires access to API keys for OMIM. HGNC and HPO external download links are public but can be updated manually in the (annotations.yaml config)[https://github.com/VillemP/illumina-pipeline/wiki/Annotations-database-config] (created when running the tool for the first time or created manually beforehand). 
 ## Gene search
 ## JSON tool
 ### Initial downloading of gene panels
