@@ -1,6 +1,18 @@
 ## 1. OMIM, HPO, HGNC update
-Running the --update tool requires access to API keys for OMIM. HGNC and HPO external download links are public but can be updated manually in the [annotations.yaml config](https://github.com/VillemP/illumina-pipeline/wiki/Annotations-database-config) (created when running the tool for the first time or created manually beforehand). 
+This tool will download [OMIM](https://omim.org/), [HPO](http://human-phenotype-ontology.github.io/), [HGNC](https://www.genenames.org/) terms to improve annotations and to **convert all gene symbols into HGNC declared symbols** where possible.
+
+Running the --update tool requires access to API keys for OMIM. HGNC and HPO external download links are public but can be updated manually in the [annotations.yaml config](https://github.com/VillemP/illumina-pipeline/wiki/Annotations-database-config) (created when running the tool for the first time or created manually beforehand).
+
+`python illumina_pipe.py --update`
+ 
 ## 2. Gene search
+This tool can be used to find genes, custom panels (panel aggregates) or PanelApp panels. The tool will try to find out if your _input query_ is a gene or panel available in your pipeline (specified by your downloaded Panels, Custom panels and genes listed in config.tsoGenes).
+
+The tool will also try to convert gene symbols into their HGNC counterparts as such it is useful to find gene synonyms.
+
+`python illumina_pipe --search`
+> Input (case-sensitive) [Ctrl+C to exit]:
+
 ## 3. JSON tool
 This tool can be used to download, update and maintain gene panels that are used for making specific orders on samples, i.e. the final annotation tables will be autofiltered to show variants of a specific gene panel (e.g. Intellectual Disability or Charcot-Marie-Tooth disease). Gene panels are based on the [UK Genomics PanelApp panels](https://panelapp.genomicsengland.co.uk/). This helps in quickly identifying pathogenic variants based on clinical hypothesis. 
 
@@ -8,7 +20,7 @@ The local representation of the PanelApp data is used to create a stable environ
 
 Currently the tool will not remove old panels from local files, meaning if any panels are removed externally, they will still exist in their previous format locally. **However if a panel is modified, all external modifications will be implemented locally!** This means if a gene is removed from a panel, it will also be removed from your local panel.
 ### 3.1. Initial downloading of gene panels
-1. `python illumina_pipe.py --json
+1. `python illumina_pipe.py --json`
 2. `yes`
 
 ### 3.2 Updating gene panels, creating creating summaries and gene tables
