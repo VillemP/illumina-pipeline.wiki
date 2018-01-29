@@ -6,7 +6,7 @@ This file must be located in the same folder as db_update.py.
 
 **directory**: /data/NGS_data/Annotations/annos
 
-_This is where the external data is downloaded)_
+_(This is where the external data is downloaded)_
 
 **hpo_host**: http://compbio.charite.de/jenkins/job/hpo.annotations.monthly/lastStableBuild/
 
