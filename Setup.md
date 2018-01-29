@@ -45,6 +45,7 @@ Check the [TrusightCancer configuration file](https://github.com/VillemP/illumin
 Download the PanelApp panels using the built in tool (configs must be filled out). **Skip this step if only using TrusightCancer (Miniseq) pipeline.**
 
 `python ~/illumina_pipe/illumina_pipeline.py --json`
+
 Follow the [tool guide](https://github.com/VillemP/illumina-pipeline/wiki/Tools#json-tool) for more information on this tool and how to create concise human-readable gene tables for gene panels.
 ***
 ### Download final additional data
