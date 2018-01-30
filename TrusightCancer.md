@@ -2,9 +2,46 @@
 Several steps are involved in converting BWA-MEM aligned .BAM files and called variants (SNVs) in .VCF files into annotated Excel tables, which can easily be filtered, highlighted and manipulated to narrow the possible number of variants down to a few candidates.
 
 The steps are as follows:
-1. Selecting variants to targeted area with set interval padding
-Illumina MiniSeq Trusight Cancer panel output after alignment is not targeted and thus all variants are in the variant files (VCF), even deep intronic variants of unknown significance. In order to reduce the variants to a manageable set GATK SelectVariants tool is used with [user-defined](https://github.com/VillemP/illumina-pipeline/wiki/TrusightCancer#padding) [interval padding](https://software.broadinstitute.org/gatk/documentation/tooldocs/3.8-0/org_broadinstitute_gatk_engine_CommandLineGATK.php#--interval_padding) to select exonic variants and interval padded (# bps) variants up- and downstream of the exons 
+### 1.1 Combine variants
+This step will use GATK [CombineVariants](https://software.broadinstitute.org/gatk/documentation/tooldocs/3.8-0/org_broadinstitute_gatk_tools_walkers_variantutils_CombineVariants.php) to create a database of all samples that have run through the pipeline for annotation statistics. The final output excel table will contain a column that will represent the number of times any specific variant has occured.
+### 1.2 Selecting variants to targeted area with set interval padding
+Illumina MiniSeq Trusight Cancer panel output after alignment is not targeted and thus all variants are in the variant files (VCF), even deep intronic variants of unknown significance. In order to reduce the variants to a manageable set GATK SelectVariants tool is used with [user-defined](https://github.com/VillemP/illumina-pipeline/wiki/TrusightCancer#padding) [interval padding](https://software.broadinstitute.org/gatk/documentation/tooldocs/3.8-0/org_broadinstitute_gatk_engine_CommandLineGATK.php#--interval_padding) to select exonic variants and interval padded (# bps) variants up- and downstream of the exons.
 
+`java -Xmx10g -jar {0}
+                           -T SelectVariants
+                           -R {1}
+                           -V {2}
+                           -L {3}
+                           -o {4}
+                           -ip {5}.format(config.toolkit, config.reference,
+                                            sample.vcfpath, config.targetfile,
+outfile, config.padding`
+
+### 1.3 Annotation
+Annotation is performed using ANNOVAR with the following settings.
+
+`perl ANNOVAR.pl INPUT annovar_db_location -buildver hg19 
+                           -out OUTPUT 
+                           -remove -protocol 
+                           refGene,avsnp147,1000g2015aug_all,1000g2015aug_eur,exac03,ljb26_all,clinvar_20170130 
+                           -argument -hgvs,-hgvs,-hgvs,-hgvs,-hgvs,-hgvs,-hgvs
+                           -operation g,f,f,f,f,f,f
+                           -nastring .
+                           -otherinfo
+-vcfinput`
+
+### 1.4 Add gene based custom annotations
+Data is added to variants based on the gene the variant affects. For example, if a variant occurs in the gene CFTR, additional information regarding the gene is added to the variant INFO field from which columns are extracted in the final excel table.
+
+Data is added from:
+* OMIM 
+* HPO terms
+* Panels.txt _(This document contains additional panels the gene belongs to, for example pathogenic variants in the TP53 gene are to be reported according to the ACMG Incidental findings guideline)_.
+
+The data is added using [vcfmanipulator.py](https://github.com/VillemP/illumina-pipeline/blob/master/pipeline_utility/vcf_manipulator.py) which takes in a text file containing GENE symbols and corresponding tab seperated DATA. If the variant corresponds to GENE, DATA is added to the variant. The text files can contain as many DATA fields for a GENE symbol as required.
 ## 2. Configuration file
-#### **padding**: 
+#### **padding**:
+
+## 3. Output
+ 
 
