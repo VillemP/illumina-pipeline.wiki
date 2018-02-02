@@ -3,8 +3,14 @@ This tool will download [OMIM](https://omim.org/), [HPO](http://human-phenotype-
 
 Running the --update tool requires access to API keys for OMIM. HGNC and HPO external download links are public but can be updated manually in the [annotations.yaml config](https://github.com/VillemP/illumina-pipeline/wiki/Annotations-database-config) (created when running the tool for the first time or created manually beforehand).
 
+### 1.1 First run
+* Create an annotations.yaml config file in your illumina-pipeline/pipeline_utility directory.
+* 
+### 1.2 Regular update
 `python illumina_pipe.py --update`
- 
+> You are about to download the latest OMIM, HPO and HGNC terms? Do you wish to continue?
+`yes`
+ The download will no commence based on the settings declared in you annotations.yaml config.
 ## 2. Gene search
 This tool can be used to find genes, custom panels (panel aggregates) or [UK Genomics PanelApp panels](https://panelapp.genomicsengland.co.uk/) panels. The tool will try to find out if your _input query_ is a gene or panel available in your pipeline (specified by your downloaded Panels, Custom panels and genes listed in config.tsoGenes).
 
