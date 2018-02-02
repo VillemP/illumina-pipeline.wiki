@@ -36,7 +36,7 @@ Create an empty configuration file with either the name and file extension minis
 ### 3.2 First run
 Run the pipeline with the command:
 
-`python ~.../illumina_pipeline/illumina_pipeline.py` or `python ~.../illumina_pipeline/miniseq/miniseq_pipeline.py`
+`python ~.../illumina_pipeline/illumina_pipeline.py` or `python ~.../illumina_pipeline/miniseq_pipeline.py`
 
 This will populate the config files with fields.
 
