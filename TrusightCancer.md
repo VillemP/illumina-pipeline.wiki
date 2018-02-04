@@ -40,8 +40,21 @@ Data is added from:
 
 The data is added using [vcfmanipulator.py](https://github.com/VillemP/illumina-pipeline/blob/master/pipeline_utility/vcf_manipulator.py) which takes in a text file containing GENE symbols and corresponding tab seperated DATA. If the variant corresponds to GENE, DATA is added to the variant. The text files can contain as many DATA fields for a GENE symbol as required.
 ## 2. Configuration file
-#### **padding**:
-
+!MiniseqConfig
+##### db_directory: /data/NGS_data/var_db_miniseq/
+##### db_name: miniseq-named-targeted-merged-n
+##### db_vcf_list_name: vcfs-sample-path.list
+##### vcf_storage_location: /data/TSC_temp/miniseq_pipe/vcfs/
+##### logfile: Miniseq-log.txt
+##### toolkit: /NGS_programs/GenomeAnalysisTK-3.6/GenomeAnalysisTK.jar
+##### reference: /data/NGS_data/hg19/ucsc.hg19.fasta
+##### targetfile: /data/TSC_temp/miniseq_pipe/coverage/trusight_cancer_manifest_aUsed.bed
+##### refseq: /data/TSC_temp/miniseq_pipe/coverage/trusight_cancer_genes_sorted.refSeq
+##### padding: 10
+##### annotator: /NGS_programs/annovar/table_annovar.pl
+##### annotation_db: /NGS_programs/annovar/humandb/
+##### custom_annotation_dir: /data/NGS_data/Annotations/
+##### snpsift: /NGS_programs/snpEff/SnpSift.jar
 ## 3. Output
  
 
