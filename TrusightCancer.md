@@ -40,7 +40,7 @@ Data is added from:
 
 The data is added using [vcfmanipulator.py](https://github.com/VillemP/illumina-pipeline/blob/master/pipeline_utility/vcf_manipulator.py) which takes in a text file containing GENE symbols and corresponding tab seperated DATA. If the variant corresponds to GENE, DATA is added to the variant. The text files can contain as many DATA fields for a GENE symbol as required.
 ## 2. Configuration file
-!MiniseqConfig
+**!MiniseqConfig**
 ##### db_directory: /data/NGS_data/var_db_miniseq/
 ##### db_name: miniseq-named-targeted-merged-n
 ##### db_vcf_list_name: vcfs-sample-path.list
