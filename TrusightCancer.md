@@ -59,7 +59,7 @@ _(Path to your hg19 (fasta) reference file
 ##### targetfile: /data/TSC_temp/miniseq_pipe/coverage/trusight_cancer_manifest_aUsed.bed
 _(Path to your .bed target file. Usually contained in the TSC run folder, that was used for alignment)_
 ##### refseq: /data/TSC_temp/miniseq_pipe/coverage/trusight_cancer_genes_sorted.refSeq
-_(Path to the sorted refSeq file, )_ 
+_(Path to the sorted refSeq file)_ 
 ##### padding: 10
 _(Number of basepairs to be padded up- and downstream of targeted regions when selecting variants (this is used to remove deep intronic variants))_ 
 ##### annotator: /NGS_programs/annovar/table_annovar.pl
@@ -70,6 +70,13 @@ _(Path to ANNOVAR's DB location)_
 _(Path containing the custom annotation text files, OMIM, HPO, HGNC data after using the [update tool](https://github.com/VillemP/illumina-pipeline/wiki/Tools#1-omim-hpo-hgnc-update)_
 ##### snpsift: /NGS_programs/snpEff/SnpSift.jar
 _(Path to the SnpSift .jar package)_
-## 3. Output
- 
+## 3. Running the pipeline tool
+### 3.1. Pipeline settings
+## 4. Output
+### 4.1 Output files
+For each sample the working directory will contain an excel table SAMPLE_NAME.PADDING.xlsx, SAMPLE_NAME.PADDING.vcf targeted variant file and a folder SAMPLE_NAME_coverage for coverage files. 
+
+### 4.2 Output table
+
+
 
