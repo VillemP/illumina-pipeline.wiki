@@ -83,14 +83,14 @@ The simplest way to run the pipeline for TrusightCancer is **batch mode**. This 
 
 `python ~/illumina-pipeline/MiniseqPipeline.py --sample SAMPLE_ID1 SAMPLE_ID2...`
 ### 3.1. Pipeline arguments
-Additional arguments are 
-1. --no_replace  or -r
+Additional arguments are:
+#### 1. --no_replace  or -r
 _(If the sample name in the current pipeline run is not unique, e.g. it is a rerun, the program will replace the older VCF with the newer copy, regardless of the content of the variants. This setting allows to keep both non-unique sample VCFs in the local database. The sample will instead be renamed and added.)_
-2. --keep or -k
+#### 2. --keep or -k
 _(Enabling this argument will keep intermediary files.)_
-3. --old or -o
+#### 3. --old or -o
 _(This will create configuration files for a script-based older version of the pipeline. Deprecated.)_
-4. --test or -t
+#### 4. --test or -t
 _(Used in a developer setting.)_
 ## 4. Output
 ### 4.1 Output files
@@ -104,6 +104,7 @@ The output excel file will contain 3 sheets. The main sheet will contain the ann
 
 The Miniseq Filterset also contains post-processing rules for the sheets which by default create rs-hyperlinks, make ANNOVAR annotations as human-readable as possible (converting underscores to spaces) for the main sheet.
 
-The second sheet contains general coverage data (which is also available in run reports). The third sheet contains target specific (per gene) coverage (e.g. if all exons of TP53 are in the .BED target file, what is the average coverage of the aligned fragments matching the targets - 97%@ >50x, 99% @ 20x, 100% @ 5x etc). 
+The second sheet contains general coverage data (which is also available in run reports). 
+The third sheet contains target specific (per gene) coverage (e.g. if all exons of TP53 are in the .BED target file, what is the average coverage of the aligned fragments matching the targets - 97%@ >50x, 99% @ 20x, 100% @ 5x etc). 
 
 
