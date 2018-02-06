@@ -73,13 +73,13 @@ _(Path to the SnpSift .jar package)_
 ## 3. Running the pipeline
 The tool can be run in either batch mode or sample mode.
 
-The simplest way to run the pipeline for TrusightCancer is batch mode. This will find all VCFs and concurrent BAMs in a project directory and uses these as unique samples:
+The simplest way to run the pipeline for TrusightCancer is **batch mode**. This will find all VCFs and concurrent BAMs in a project directory and uses these as unique samples:
 
 `cd to project_dir`
 
 `python ~/illumina-pipeline/MiniseqPipeline.py --batch`
 
-Sample mode can be used to rerun specific VCF files or select a few samples in a project directory:
+**Sample mode** can be used to rerun specific VCF files or select a few samples in a project directory:
 
 `python ~/illumina-pipeline/MiniseqPipeline.py --sample SAMPLE_ID1 SAMPLE_ID2...`
 ### 3.1. Pipeline arguments
