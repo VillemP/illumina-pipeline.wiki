@@ -70,8 +70,28 @@ _(Path to ANNOVAR's DB location)_
 _(Path containing the custom annotation text files, OMIM, HPO, HGNC data after using the [update tool](https://github.com/VillemP/illumina-pipeline/wiki/Tools#1-omim-hpo-hgnc-update)_
 ##### snpsift: /NGS_programs/snpEff/SnpSift.jar
 _(Path to the SnpSift .jar package)_
-## 3. Running the pipeline tool
-### 3.1. Pipeline settings
+## 3. Running the pipeline
+The tool can be run in either batch mode or sample mode.
+
+The simplest way to run the pipeline for TrusightCancer is batch mode. This will find all VCFs and concurrent BAMs in a project directory and uses these as unique samples:
+
+`cd to project_dir`
+
+`python ~/illumina-pipeline/MiniseqPipeline.py --batch`
+
+Sample mode can be used to rerun specific VCF files or select a few samples in a project directory:
+
+`python ~/illumina-pipeline/MiniseqPipeline.py --sample SAMPLE_ID1 SAMPLE_ID2...`
+### 3.1. Pipeline arguments
+Additional arguments are 
+1. --no_replace  or -r
+_(If the sample name in the current pipeline run is not unique, e.g. it is a rerun, the program will replace the older VCF with the newer copy, regardless of the content of the variants. This setting allows to keep both non-unique sample VCFs in the local database. The sample will instead be renamed and added.)_
+2. --keep or -k
+_(Enabling this argument will keep intermediary files.)_
+3. --old or -o
+_(This will create configuration files for a script-based older version of the pipeline. Deprecated.)_
+4. --test or -t
+_(Used in a developer setting.)_
 ## 4. Output
 ### 4.1 Output files
 For each sample the working directory will contain an excel table SAMPLE_NAME.PADDING.xlsx, SAMPLE_NAME.PADDING.vcf targeted variant file and a folder SAMPLE_NAME_coverage for coverage files. 
