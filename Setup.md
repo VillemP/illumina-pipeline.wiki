@@ -46,7 +46,7 @@ This will populate the config files with fields.
 ***
 ### 3.3 Fill in the fields in the config
 Fill out the fields with the locations of your corresponding directories or API keys.
-Check the [TrusightCancer configuration file](https://github.com/VillemP/illumina-pipeline/wiki/TrusightCancer#configuration-file) and [TrusightOne configuration file](https://github.com/VillemP/illumina-pipeline/wiki/TrusightOne#configuration-file) pages for more info.
+Check the [TrusightCancer configuration file](https://github.com/VillemP/illumina-pipeline/wiki/TrusightCancer#2-configuration-file) and [TrusightOne configuration file](https://github.com/VillemP/illumina-pipeline/wiki/TrusightOne#2-configuration-file) pages for more info.
 ***
 ### 3.4 Download PanelApp gene panel data
 Download the PanelApp panels using the built in tool (configs must be filled out). **Skip this step if only using TrusightCancer (Miniseq) pipeline.**
