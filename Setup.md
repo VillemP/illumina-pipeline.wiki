@@ -7,6 +7,8 @@ In order to download the illumina-pipeline and all of its parts, clone the repos
 
 `git clone https://github.com/VillemP/illumina-pipeline.git`
 
+No building is required.
+
 ## 2. Additional steps
 ### 2.1 External programs
 The pipeline runs using several external program executables and thus the following programs are needed:
