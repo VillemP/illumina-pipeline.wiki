@@ -15,7 +15,8 @@ The pipeline runs using several external program executables and thus the follow
 1. [GATK v3.6](https://software.broadinstitute.org/gatk/)
 2. [ANNOVAR](http://annovar.openbioinformatics.org/en/latest/)
 3. [SnpSift](http://snpeff.sourceforge.net/SnpSift.html)
-4. [OMIM API access](https://omim.org/api) (an API key is required)
+4. [VCFTools](https://vcftools.github.io/index.html)
+5. [OMIM API access](https://omim.org/api) (an API key is required)
 
 Licenses for some programs are required and access is granted by each entity.
 Download and install these programs according to the respective resources in the links given and take note of where the applications are located (e.g. ~/NGS/programs/GATK/gatktoolkit.jar) for the pipeline configuration file.
