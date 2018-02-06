@@ -77,6 +77,13 @@ _(Path to the SnpSift .jar package)_
 For each sample the working directory will contain an excel table SAMPLE_NAME.PADDING.xlsx, SAMPLE_NAME.PADDING.vcf targeted variant file and a folder SAMPLE_NAME_coverage for coverage files. 
 
 ### 4.2 Output table
+The output excel file will contain 3 sheets. The main sheet will contain the annotated variants with Excel's autofilter active. The active autofilters are contained in the [Miniseq Filterset](https://github.com/VillemP/illumina-pipeline/blob/master/miniseq/miniseq_excel_filters.py) class and by default filter in following variants:
+1. QUAL > 30
+2. ExaC frequency of the allele is <0.05
+3. Variant type is nonsynonymous SNV, stopgain, stoploss, frameshift, unknown or blank
 
+The Miniseq Filterset also contains post-processing rules for the sheets which by default create rs-hyperlinks, make ANNOVAR annotations as human-readable as possible (converting underscores to spaces) for the main sheet.
+
+The second sheet contains general coverage data (which is also available in run reports). The third sheet contains target specific (per gene) coverage (e.g. if all exons of TP53 are in the .BED target file, what is the average coverage of the aligned fragments matching the targets - 97%@ >50x, 99% @ 20x, 100% @ 5x etc). 
 
 
