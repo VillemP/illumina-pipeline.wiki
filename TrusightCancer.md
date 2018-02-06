@@ -41,20 +41,35 @@ Data is added from:
 The data is added using [vcfmanipulator.py](https://github.com/VillemP/illumina-pipeline/blob/master/pipeline_utility/vcf_manipulator.py) which takes in a text file containing GENE symbols and corresponding tab seperated DATA. If the variant corresponds to GENE, DATA is added to the variant. The text files can contain as many DATA fields for a GENE symbol as required.
 ## 2. Configuration file
 **!MiniseqConfig**
+_(Mandatory header line)_
 ##### db_directory: /data/NGS_data/var_db_miniseq/
+_(Path to where the combined database VCF file will be stored)_
 ##### db_name: miniseq-named-targeted-merged-n
+_(Name of combined VCF file serving as the local database of variants)_
 ##### db_vcf_list_name: vcfs-sample-path.list
+_(A list of all samples (vcfs) and where they're located. Used with the -L trigger in GATK CombineVariants. Located in **db_directory**)_
 ##### vcf_storage_location: /data/TSC_temp/miniseq_pipe/vcfs/
+_(Path to the folder containing all the VCF files. VCFs will be stored here on each run, their paths recorded in **db_vcf_list_name**.)_
 ##### logfile: Miniseq-log.txt
+_(Name of your log file)_
 ##### toolkit: /NGS_programs/GenomeAnalysisTK-3.6/GenomeAnalysisTK.jar
+_(Path to your GATK file)_
 ##### reference: /data/NGS_data/hg19/ucsc.hg19.fasta
+_(Path to your hg19 (fasta) reference file
 ##### targetfile: /data/TSC_temp/miniseq_pipe/coverage/trusight_cancer_manifest_aUsed.bed
+_(Path to your .bed target file. Usually contained in the TSC run folder, that was used for alignment)_
 ##### refseq: /data/TSC_temp/miniseq_pipe/coverage/trusight_cancer_genes_sorted.refSeq
+_(Path to the sorted refSeq file, )_ 
 ##### padding: 10
+_(Number of basepairs to be padded up- and downstream of targeted regions when selecting variants (this is used to remove deep intronic variants))_ 
 ##### annotator: /NGS_programs/annovar/table_annovar.pl
+_(Path to your ANNOVAR)_
 ##### annotation_db: /NGS_programs/annovar/humandb/
+_(Path to ANNOVAR's DB location)_
 ##### custom_annotation_dir: /data/NGS_data/Annotations/
+_(Path containing the custom annotation text files, OMIM, HPO, HGNC data after using the [update tool](https://github.com/VillemP/illumina-pipeline/wiki/Tools#1-omim-hpo-hgnc-update)_
 ##### snpsift: /NGS_programs/snpEff/SnpSift.jar
+_(Path to the SnpSift .jar package)_
 ## 3. Output
  
 
