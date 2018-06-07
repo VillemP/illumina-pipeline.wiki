@@ -96,4 +96,4 @@ _(path to the [downloaded HGNC symbols](https://github.com/VillemP/illumina-pipe
 
 ***
 
-## 3. Dependancies
+## 3. Dependencies
