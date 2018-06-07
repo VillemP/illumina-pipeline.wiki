@@ -100,3 +100,5 @@ _(path to the [downloaded HGNC symbols](https://github.com/VillemP/illumina-pipe
 Python libraries:
 1. scandir (improves loading time)
 2. 
+
+## 4. Commands
