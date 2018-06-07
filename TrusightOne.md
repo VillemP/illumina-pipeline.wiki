@@ -102,3 +102,60 @@ Python libraries:
 2. 
 
 ## 4. Commands
+usage: TruesightOne pipeline command-line tool [-h]
+                                               [-b | -s SAMPLES [SAMPLES ...]
+                                               | -o | -j | -u | --search
+                                               [SEARCH]] [-p PANELS]
+                                               [--overwrite] [-a] [-c] [-t]
+                                               [-k] [-l] [-g] [-m NCPUS]
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -b, --batch           Find all unique .vcf files and their matching .bams.
+                        in the current directory tree. Program will only run
+                        if each vcf has a matching .bam file.
+  -s SAMPLES [SAMPLES ...], --samples SAMPLES [SAMPLES ...]
+                        Followed by a list of unique sample identifiers e.g.
+                        -s E0000001 E000002 E0000003 which are to be run
+                        through the pipeline. Will only run if samples have a
+                        matching vcf and bam file.
+  -o, --old             Creates text based config files for shell scripts.
+                        Automatically updates the variant database.
+  -j, --json            Updates the existing JSON panel database. Can also
+                        write the tab delimited table of all panels (version
+                        1.0 and upper) and/or table of combined panels.
+  -u, --update          Updates the custom annotations for HPO, OMIM terms.
+  --search [SEARCH]     The gene tool is a tool to help search for genes and
+                        panels covered by Truesight One from custom panels,
+                        PanelApp panels and HGNC gene symbols.
+  -p PANELS, --panels PANELS
+                        The input file that determines the genes or panels
+                        that will be marked in the final excel file (column
+                        GeneReq) with an extra annotation (ORDERED for genes
+                        and PANEL_KEY/PANEL_ID/PANEL_NAME) for each gene
+                        represented in the panel). Genes can have numerous
+                        annotations depending on the complexity of the order.
+                        An example --panels panels.txt file has one or more
+                        samples (matching the --samples or --batch arg with
+                        the structure SAMPLE_ID_1<tab>PANEL_NAME_1, PANEL_2,
+                        PANEL_ID, etc<tab>GENE1, DMD, FBN1 or -<newline>
+                        SAMPLE_ID_2<tab>PANEL_2<tab>-\n
+                        SAMPLE_ID_3<tab>-<tab>GENE2, DMD, FBN1\n
+  --overwrite           Will skip copying the VCF file to the VCF directory
+                        specified in the config file(overwrites VCF in the
+                        DB).Useful in a test scenario when running large
+                        batches repeatedly
+  -a, --annotate        The output will contain a table with the annotated
+                        variants. Run this explicitly for annotations
+  -c, --coverage        Calculates the coverage tables for the sample's order
+                        and adds it to the output excel file new pages.
+  -t, --testmode        Skips the variant DB recompilation (CombineVariants)
+                        step, expects the DB to exist.
+  -k, --keep            Keep intermediary annotation and coverage files.
+  -l, --legacy          Create the list files required for running legacy bash
+                        scripts.
+  -g, --gendercheck     Calculate the heterogenity for each sample and output
+                        it as a table.
+  -m NCPUS, --ncpus NCPUS
+                        The number of CPUs dedicated to the annotation
+                        process.
