@@ -97,3 +97,6 @@ _(path to the [downloaded HGNC symbols](https://github.com/VillemP/illumina-pipe
 ***
 
 ## 3. Dependencies
+Python libraries:
+1. scandir (improves loading time)
+2. 
