@@ -33,7 +33,7 @@ Data is added from:
 * HPO terms
 * Panels.txt _(This document contains additional panels the gene belongs to, for example pathogenic variants in the TP53 gene are to be reported according to the ACMG Incidental findings guideline)_.
 
-The data is added using [vcfmanipulator.py](https://github.com/VillemP/illumina-pipeline/blob/master/pipeline_utility/vcf_manipulator.py) which takes in a text file containing GENE symbols and corresponding tab seperated DATA. If the variant corresponds to GENE, DATA is added to the variant. The text files can contain as many DATA fields for a GENE symbol as required.
+The data is added using [vcfmanipulator.py](https://github.com/VillemP/illumina-pipeline/blob/master/pipeline_utility/vcf_manipulator.py) which takes in a text file containing GENE symbols and corresponding tab separated DATA. If the variant corresponds to GENE, DATA is added to the variant. The text files can contain as many DATA fields for a GENE symbol as required.
 ## 2. Configuration file
 
 The configuration file should be located in the same folder as your python script illumina_pipe.py All fields can be edited to your corresponding work environment. 
