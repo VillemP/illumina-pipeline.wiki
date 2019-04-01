@@ -50,7 +50,7 @@ _(Directory for the location of combined VCF files)_
 _(Name of combined VCF files --> converted to name+currentDB)_
 
 ##### **db_base_n**: 1000 
-_(The number of samples in a "base" combined VCF file, for example if the first "sample" VCF in db_vcf_list_name is a combined VCF of 1000 samples, this field would set to 1000, otherwise 0)_
+_(The number of samples in a "base" combined VCF file, for example if the first "sample" VCF in db_vcf_list_name is a combined VCF of 1000 samples, this field would have to be set to 1000, otherwise 0)_
 
 ##### **db_vcf_list_name**: vcfs-sample-path.list 
 _(file that contains all the VCFs to be combined)_
